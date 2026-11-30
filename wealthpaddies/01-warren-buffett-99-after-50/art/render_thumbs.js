@@ -7,9 +7,9 @@ const base=(text)=>`<body style="margin:0;width:1280px;height:720px;position:rel
 <div style="position:absolute;left:20px;bottom:-40px;width:520px">${svg}</div>
 <div style="position:absolute;right:50px;top:50px;text-align:right">${text}</div></body>`;
 const s='-webkit-text-stroke:4px #000;text-shadow:6px 6px 0 #000;line-height:1';
-const A=`<div style="font-size:64px;color:#fff;${s}">99% OF HIS MONEY</div>
-<div style="font-size:64px;color:#fff;${s}">CAME</div>
-<div style="font-size:170px;color:#f5c542;${s};margin-top:6px">AFTER 50</div>
+const A=`<div style="font-size:66px;color:#fff;${s}">99% OF HIS MONEY</div>
+<div style="font-size:66px;color:#fff;${s};margin-top:4px">CAME AFTER</div>
+<div style="font-size:178px;color:#f5c542;${s};-webkit-text-stroke:6px #000;margin-top:8px">AGE 50</div>
 <div style="display:inline-block;margin-top:26px;background:#3ddc6e;color:#062b14;font-size:44px;padding:6px 22px;border:5px solid #000;transform:rotate(-2deg)">WARREN BUFFETT</div>`;
 const B=`<div style="font-size:70px;color:#fff;${s}">AT 50: <span style="color:#ff5a5a">$0.3B</span></div>
 <div style="font-size:70px;color:#fff;${s};margin-top:8px">TODAY:</div>
