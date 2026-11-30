@@ -218,7 +218,7 @@ S(22, {"kind": "trading", "mood": "green"}, [ch("kid", 520, 1020, .8, 'happy', '
   [C(40, 1250, 420, 'plain', 240, GREEN, frm=27, dur=1.2), STAMP("SOLD!", 1250, 680, 110, '#2a7a38', 1.6, 6), T("TINY PROFIT", 1250, 820, 56, WHITE, font='hand', start=2.2)], cam(1.0, 1.15))
 S(23, {"kind": "trading", "mood": "green"}, [ch("kid", 460, 1020, .8, 'shock', 'facepalm', .3)],
   [C(200, 1250, 380, 'plain', 260, GREEN, frm=40, dur=2.2), ARROW([[0, 300], [200, 240], [350, 160], [500, 0]], 1000, 300, GREEN, .3, 2.0)], cam(1.0, 1.2))
-S(24, {"kind": "library"}, [ch("kid", 760, 1000, .85, 'think', 'think', .3)], [T("LESSON #1", 760, 300, 110, GOLD, start=.3)], cam(1.0, 1.15))
+S(24, {"kind": "library"}, [ch("kid", 1380, 1000, .85, 'think', 'think', .3)], [T("LESSON #1", 650, 300, 110, GOLD, start=.3)], cam(1.0, 1.15))
 S(25, None, None, None, type='card', text="The money isn't made in the buying or the selling.")
 SHOTS[-1].update(id="c025")
 S(26, {"kind": "park", "time": "day"}, [ch("kid", 560, 990, .8, 'happy', 'idle', .3)],
@@ -258,7 +258,7 @@ S(43, {"kind": "map", "cities": [[420, 330], [560, 290]]}, None,
    ARROW([[0, 0], [70, -60], [140, -40]], 420, 330, GOLD, 1.3, 1.0, 8, 'arrow', '14 10'), T("KEPT INVESTING. KEPT ASKING.", 1250, 760, 70, GOLD, start=1.6)], cam(1.6, 1.8, 500, 330, 520, 330))
 S(44, {"kind": "office", "time": "day", "calendar": "1954"}, [ch("young", 640, 990, .95, 'laugh', 'cheer', .4), ch("graham", 1320, 990, .95, 'happy', 'present', -.4)],
   [STAMP("HIRED!", 960, 300, 110, '#2a7a38', .8, 4), TAG("NEW YORK, 1954")], cam(1.0, 1.12))
-S(45, {"kind": "library"}, [ch("young", 640, 1010, .95, 'smug', 'think', .3)], [T("SMALL DETAIL.", 1250, 330, 90, WHITE), T("SAYS EVERYTHING.", 1250, 460, 96, GOLD, start=1.0)], cam(1.0, 1.15))
+S(45, {"kind": "library"}, [ch("young", 1380, 1010, .95, 'smug', 'think', -.3)], [T("SMALL DETAIL.", 650, 330, 90, WHITE), T("SAYS EVERYTHING.", 650, 460, 96, GOLD, start=1.0)], cam(1.0, 1.15))
 S([46, 47], {"kind": "hill", "time": "day"}, [ch("young", 520, 900, .85, 'angry', 'push', .4, path=[{"t": 0, "x": 420, "y": 960}, {"t": 4, "x": 900, "y": 820}])],
   [T("HE DIDN'T GIVE UP", 1250, 220, 90, GOLD), T("HE KEPT AT IT.", 1250, 340, 70, WHITE, font='hand', start=2.0)], cam(1.0, 1.15))
 S(48, {"kind": "office", "time": "night", "calendar": "1956"}, [ch("young", 640, 990, .95, 'happy', 'hold', .3)],
@@ -322,7 +322,7 @@ S(83, {"kind": "city", "time": "night", "landmark": "skyscraper"}, [ch("mid", 64
 S(84, {"kind": "vault"}, [ch("mid", 560, 1010, 1.0, 'grin', 'cheer', .3)], [C(1, 1270, 420, 'B', 240, GREEN, dur=1.4, dec=0), TAG("MID-50s")], cam(1.0, 1.15), fx=["confetti"])
 S(85, None, None, None, type='linechart', title='BUFFETT NET WORTH', points=[[200, 860], [500, 850], [800, 835], [1000, 800], [1150, 720], [1300, 580], [1450, 400], [1620, 180]])
 SHOTS[-1]["id"] = "lc085"
-S(86, {"kind": "library"}, [ch("housel", 600, 1010, 1.0, 'happy', 'present', .4)], [P(book('THE PSYCHOLOGY OF MONEY', '#e8e2cc'), 1250, 470, 1.2, .3, 'pop', 'float'), T("MORGAN HOUSEL", 1250, 830, 60, WHITE, font='hand', start=1.0)], cam(1.0, 1.15))
+S(86, {"kind": "library"}, [ch("housel", 1380, 1010, 1.0, 'happy', 'present', -.4)], [P(book('THE PSYCHOLOGY OF MONEY', '#e8e2cc'), 650, 470, 1.2, .3, 'pop', 'float'), T("MORGAN HOUSEL", 650, 830, 60, WHITE, font='hand', start=1.0)], cam(1.0, 1.15))
 S(87, None, None, None, type='numbers', paper='#e9e2d0', objects=[{"kind": "cash", "x": 960, "y": 1000, "rows": 4, "s": 1.0}],
   items=[NI("", 960, 450, 260, GREEN, .2, counter={"from": 0, "to": 84.5, "fmt": "B", "dur": 1.8, "dec": 1}), NI("TOTAL NET WORTH (2018)", 960, 620, 80, INK, 1.4, font='hand', glow=0)])
 SHOTS[-1]["id"] = "n087"
@@ -379,10 +379,10 @@ SHOTS[-1]["id"] = "lc117"
 S(118, {"kind": "hill", "time": "day"}, [ch("warren", 360, 560, .7, 'grin', 'point', .4)], [T("EXACTLY WHAT HAPPENED TO BUFFETT", 1150, 200, 64, '#1d3f8f', stroke=WHITE, sw=10)], cam(1.0, 1.12))
 S(119, {"kind": "hill", "time": "day"}, None, [P(snowball(30), 400, 470, 1, .1, None, 'spin', kf=[{"t": 4, "x": 900, "y": 640, "s": 1.6, "ease": "lin"}]), T("EARLY DECADES:", 1300, 240, 80, '#1d3f8f', stroke=WHITE), T("BUILDING THE SNOWBALL", 1300, 340, 70, '#1d3f8f', stroke=WHITE, start=.8)], cam(1.0, 1.1))
 S(120, {"kind": "hill", "time": "day"}, None, [P(snowball(60), 700, 600, 1, .1, None, 'spin', kf=[{"t": 3, "x": 1500, "y": 860, "s": 4.0, "ease": "in"}]), T("LATER DECADES: THE AVALANCHE", 960, 200, 80, RED, stroke=WHITE)], cam(1.0, 1.2), shake=[{"at": 2.4, "dur": .8, "amp": 12}])
-S(121, {"kind": "library"}, [ch("housel", 600, 1010, 1.0, 'think', 'think', .4)], [T("ONE MORE CALCULATION", 1250, 330, 80, GOLD)], cam(1.0, 1.15))
+S(121, {"kind": "library"}, [ch("housel", 1380, 1010, 1.0, 'think', 'think', -.4)], [T("ONE MORE CALCULATION", 650, 330, 80, GOLD)], cam(1.0, 1.15))
 S(122, None, None, None, type='triptych', panels=[
-    {"set": {"kind": "office", "time": "day", "calendar": "AGE 30-60"}, "chars": [ch("mid", 960, 990, 1.2, 'neutral', 'idle', 0)], "layers": [T("START 30, RETIRE 60", 960, 200, 80, GOLD, hud=False)], "cx": 960, "cy": 600, "k": 1.4},
-    {"set": {"kind": "vault"}, "chars": [ch("warren", 960, 1010, 1.2, 'happy', 'cheer', 0)], "layers": [T("START 11, NEVER STOP", 960, 200, 80, GREEN, hud=False)], "cx": 960, "cy": 600, "k": 1.4, "at": 1.4, "from": "right"}])
+    {"set": {"kind": "office", "time": "day", "calendar": "AGE 30-60"}, "chars": [ch("mid", 960, 990, 1.2, 'neutral', 'idle', 0)], "layers": [T("START 30, RETIRE 60", 960, 200, 80, GOLD, hud=False)], "cx": 960, "cy": 540, "k": 1.0},
+    {"set": {"kind": "vault"}, "chars": [ch("warren", 960, 1010, 1.2, 'happy', 'cheer', 0)], "layers": [T("START 11, NEVER STOP", 960, 200, 80, GREEN, hud=False)], "cx": 960, "cy": 540, "k": 1.0, "at": 1.4, "from": "right"}])
 SHOTS[-1]["id"] = "tr122"
 S(123, None, None, None, type='triptych', panels=[
     {"type": "numbers", "paper": "#efe5d5", "items": [NI("", 480, 540, 170, RED, .2, counter={"from": 0, "to": 12, "fmt": "M", "dur": 1.4, "dec": 0}), NI("SAME SKILL", 480, 720, 60, INK, 1.2, font='hand', glow=0)]},
@@ -453,8 +453,8 @@ S(165, {"kind": "trading", "mood": "green"}, [ch("warren", 560, 1020, 1.0, 'smug
 S(166, None, None, None, type='linechart', title='SLOWLY... THEN ALL AT ONCE', points=[[200, 860], [700, 845], [1000, 820], [1200, 760], [1380, 620], [1520, 420], [1640, 170]])
 SHOTS[-1]["id"] = "lc166"
 S(167, None, None, None, type='triptych', panels=[
-    {"set": {"kind": "grocery", "sign": "BUFFETT &amp; SON"}, "chars": [ch("kid", 960, 990, 1.2, 'grin', 'hold', 0)], "layers": [T("1936", 960, 200, 90, GOLD, hud=False)], "cx": 960, "cy": 600, "k": 1.4},
-    {"set": {"kind": "vault"}, "chars": [ch("warren", 960, 1010, 1.2, 'laugh', 'cheer', 0)], "layers": [T("TODAY", 960, 200, 90, GREEN, hud=False)], "cx": 960, "cy": 600, "k": 1.4, "at": 1.4, "from": "right"}])
+    {"set": {"kind": "grocery", "sign": "BUFFETT &amp; SON"}, "chars": [ch("kid", 960, 990, 1.2, 'grin', 'hold', 0)], "layers": [T("1936", 960, 200, 90, GOLD, hud=False)], "cx": 960, "cy": 540, "k": 1.0},
+    {"set": {"kind": "vault"}, "chars": [ch("warren", 960, 1010, 1.2, 'laugh', 'cheer', 0)], "layers": [T("TODAY", 960, 200, 90, GREEN, hud=False)], "cx": 960, "cy": 540, "k": 1.0, "at": 1.4, "from": "right"}])
 SHOTS[-1]["id"] = "tr167"
 S(168, {"kind": "office", "time": "night", "calendar": "SECRET?"}, [ch("warren", 560, 990, 1.0, 'happy', 'shrug', .3)], [STAMP("NO SECRET FORMULA", 1250, 400, 70, start=.4)], cam(1.0, 1.12))
 S(169, {"kind": "hill", "time": "dusk"}, [ch("warren", 420, 560, .75, 'happy', 'push', .4)], [P(snowball(60), 640, 540, 1, 0, None, 'spin'), T("PATIENCE", 1350, 220, 80, GOLD, start=.2), T("DISCIPLINE", 1350, 330, 80, GOLD, start=1.0), T("A LONG HILL", 1350, 440, 80, GOLD, start=1.8)], cam(1.0, 1.12))

@@ -7,6 +7,9 @@ src, out = sys.argv[1], sys.argv[2]
 W, Hh = map(int, subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().split(','))
 k = W / 1920
 words = json.load(open(f'{H}/data/words.json'))
+_m = 0.0
+for w in words:   # word times must only go forward
+    w['start'] = max(w['start'], _m); w['end'] = max(w['end'], w['start'] + .08); _m = w['start'] + .02
 L = json.load(open(f'{H}/data/lines.json'))['lines']
 
 # ---- caption chunks: <= 6 words / 34 chars, break at line ends, sentence ends and pauses ----
@@ -48,6 +51,15 @@ for ci, ch in enumerate(chunks):
             t = clean(x['w'].upper())
             parts.append('{\\c&H2AC5F5&}' + t + '{\\c&HFFFFFF&}' if j == wi else t)
         ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},Cap,,0,0,0,,{' '.join(parts)}")
+ev = [a for a in ass[1:]]
+import re as _re
+def _t(s): h, m, x = s.split(':'); return int(h) * 3600 + int(m) * 60 + float(x)
+rows = [(_t(e.split(',')[1]), _t(e.split(',')[2]), e) for e in ev]; rows.sort(key=lambda r: r[0]); fixed = []
+for i, (a, b, e) in enumerate(rows):
+    nb = min(b, rows[i + 1][0]) if i + 1 < len(rows) else b
+    if nb - a < .03: continue
+    p_ = e.split(','); p_[2] = ts(nb); fixed.append(','.join(p_))
+ass = [ass[0]] + fixed
 open(f'{H}/data/captions.ass', 'w').write('\n'.join(ass) + '\n')
 print(len(chunks), 'caption chunks')
 
