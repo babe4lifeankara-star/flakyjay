@@ -1,0 +1,129 @@
+diff -ru /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/layers.js /root/robbiskill/engine/layers.js
+--- /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/layers.js	2026-11-30 06:29:08.466065925 +0000
++++ /root/robbiskill/engine/layers.js	2026-11-30 07:18:54.063820272 +0000
+@@ -193,6 +193,7 @@
+     for (let i = 0; i < n; i++) { const hh = (H * .45 + r() * H * .55) * sc * ease(c01((lt - (i / n) * ap) / .3)); s += `<rect x="${(i * bw).toFixed(1)}" y="${(-hh).toFixed(1)}" width="${(bw * 1.15).toFixed(1)}" height="${hh.toFixed(1)}" fill="${cols[i % cols.length]}" stroke="#3b4a60" stroke-width="2"/>` }
+     return `<g transform="translate(${-W / 2} 0)">${s}</g>`;
+   }
++  if (k === 'svg') return l.svg || '';
+   if (k === 'cash') return cashSVG(0, 0, 1, l.rows || 2);
+   if (k === 'fire') return fireSVG(lt, 0, 0, 1);
+   if (k === 'balloon') return balloonSVG(lt, 0, 0, 1);
+diff -ru /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/puppet.js /root/robbiskill/engine/puppet.js
+--- /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/puppet.js	2026-11-30 06:29:08.466368448 +0000
++++ /root/robbiskill/engine/puppet.js	2026-11-30 07:16:20.147978982 +0000
+@@ -41,6 +41,9 @@
+   const strands = (n) => { return ""; let q = ''; for (let i = 0; i < n; i++) { const x = -52 + i * (104 / (n - 1)) + fs * .5, y0 = -30 - 22 * (1 - Math.pow((x - fs * .5) / 70, 2)); q += `<path d="M${x} ${y0} Q${x + 7} ${y0 - 9} ${x + 15} ${y0 - 2}" fill="none" stroke="${PINK}" stroke-width="${sw * .5}" stroke-linecap="round" opacity=".5"/>`; } return q; };
+   switch (st) {
+     case 'bald': return '';
++    case 'buffett': { let q = `<path d="M${-R + 14} -46 C${-R + 30} -86 ${R - 24} -92 ${R - 10} -50 C${R - 34} -70 ${-R + 40} -72 ${-R + 14} -46 Z" ${f}/>`;
++      [-1, 1].forEach(m => q += `<path d="M${m * 70} -62 C${m * 96} -64 ${m * 112} -44 ${m * 110} -26 C${m * 120} -12 ${m * 116} 8 ${m * 104} 14 C${m * 110} 26 ${m * 98} 36 ${m * 86} 30 L${m * 84} -20 C${m * 84} -40 ${m * 78} -54 ${m * 70} -62 Z" ${f}/>`);
++      return q + hl(`M${-40 + fs} -74 Q${0 + fs} -84 ${40 + fs} -72 Q${0 + fs} -78 ${-40 + fs} -74 Z`); }
+     case 'slick': return `<path d="${cap}" ${f}/>${hl(`M${-50 + fs} -62 Q${-10 + fs} -78 ${34 + fs} -64 Q${0 + fs} -70 ${-50 + fs} -62 Z`)}${strands(6)}`;
+     case 'short': return `<path d="M${-R - 4} 0 A${R + 4} ${R + 4} 0 0 1 ${R + 4} 0 L${R - 4} -38 Q${fs} -66 ${-R + 4} -38 Z" ${f}/>${hl(`M${-48 + fs} -60 Q${-6 + fs} -76 ${38 + fs} -62 Q${0 + fs} -68 ${-48 + fs} -60 Z`)}${strands(7)}`;
+     case 'curly': return [[-66, -46, 34], [-36, -72, 36], [4, -82, 36], [44, -70, 34], [68, -42, 30], [-76, -14, 26], [80, -10, 24], [-14, -56, 30], [26, -50, 28]].map(([x, y, r]) => `<circle cx="${x + fs * .5}" cy="${y}" r="${r}" ${f}/>`).join('') + [[-30, -78], [10, -88], [48, -74]].map(([x, y]) => `<circle cx="${x + fs * .5}" cy="${y}" r="9" fill="#fff" opacity=".2"/>`).join('');
+@@ -135,10 +138,13 @@
+     else if (eyes === 'half') g += `<clipPath id="hf${Math.round(c.x)}${e0}"><rect x="${x - 20}" y="${ey0 - 3}" width="40" height="24"/></clipPath><ellipse cx="${x}" cy="${ey0}" rx="${6.5 * q}" ry="9" fill="${PINK}" clip-path="url(#hf${Math.round(c.x)}${e0})"/><line x1="${x - 13 * q}" y1="${ey0 - 4}" x2="${x + 13 * q}" y2="${ey0 - 4}" stroke="${PINK}" stroke-width="${lw * .8}" stroke-linecap="round"/>`;
+     else g += `<ellipse cx="${x + (c.look || 0) * 5}" cy="${ey0}" rx="${5.8 * q}" ry="8.4" fill="${PINK}"/><circle cx="${x + 1.5 + (c.look || 0) * 5}" cy="${ey0 - 3}" r="1.9" fill="#fff" opacity=".85"/>`;
+     const inner = e0 < 0 ? 1 : -1, by = ey0 - 29 - brow * 9, tl = bt * 7;
+-    g += `<line x1="${x - 13 * q}" y1="${by + (inner > 0 ? tl : -tl)}" x2="${x + 13 * q}" y2="${by + (inner > 0 ? -tl : tl)}" stroke="${PINK}" stroke-width="${lw * 1.15}" stroke-linecap="round"/>`;
+-    if (sp.glasses) g += `<ellipse cx="${x}" cy="${ey0}" rx="${25 * q}" ry="25" fill="#e1f0ff" fill-opacity=".22" stroke="${PINK}" stroke-width="${lw * .7}"/>`;
++    if (sp.brow_col) { const bl = `x1="${x - 17 * q}" y1="${by - 4 + (inner > 0 ? tl : -tl)}" x2="${x + 17 * q}" y2="${by - 4 + (inner > 0 ? -tl : tl)}" stroke-linecap="round"`; g += `<line ${bl} stroke="${PINK}" stroke-width="${lw * 2.9}"/><line ${bl} stroke="${sp.brow_col}" stroke-width="${lw * 1.9}"/>`; }
++    else g += `<line x1="${x - 13 * q}" y1="${by + (inner > 0 ? tl : -tl)}" x2="${x + 13 * q}" y2="${by + (inner > 0 ? -tl : tl)}" stroke="${PINK}" stroke-width="${lw * 1.15}" stroke-linecap="round"/>`;
++    if (sp.glasses === 'thick') g += `<rect x="${x - 28 * q}" y="${ey0 - 22}" width="${56 * q}" height="44" rx="12" fill="#e1f0ff" fill-opacity=".2" stroke="${PINK}" stroke-width="${lw * 1.5}"/>`;
++    else if (sp.glasses) g += `<ellipse cx="${x}" cy="${ey0}" rx="${25 * q}" ry="25" fill="#e1f0ff" fill-opacity=".22" stroke="${PINK}" stroke-width="${lw * .7}"/>`;
+   });
+-  if (sp.glasses) g += `<line x1="${fx - 6}" y1="${ey0 - 2}" x2="${fx + 6}" y2="${ey0 - 2}" stroke="${PINK}" stroke-width="${lw * .7}"/>`;
++  if (sp.glasses) g += `<line x1="${fx - 6}" y1="${ey0 - 2}" x2="${fx + 6}" y2="${ey0 - 2}" stroke="${PINK}" stroke-width="${lw * (sp.glasses === 'thick' ? 1.4 : .7)}"/>`;
++  if (sp.glasses === 'thick') [-1, 1].forEach(m => g += `<line x1="${m * 58 + fx}" y1="${ey0 - 10}" x2="${m * (R - 4)}" y2="${ey0 - 14}" stroke="${PINK}" stroke-width="${lw * 1.2}"/>`);
+   const mx = face * 32, my = 42;
+   if (sp.moustache) g += `<path d="M${mx} ${my - 20} C${mx - 12} ${my - 28} ${mx - 30} ${my - 22} ${mx - 40} ${my - 30} C${mx - 30} ${my - 10} ${mx - 12} ${my - 12} ${mx} ${my - 15} C${mx + 12} ${my - 12} ${mx + 30} ${my - 10} ${mx + 40} ${my - 30} C${mx + 30} ${my - 22} ${mx + 12} ${my - 28} ${mx} ${my - 20} Z" fill="${sp.hair_col}"/>`;
+   if (sp.beard) g += `<path d="M${-R + 6} 10 Q${-R + 10} ${R + 6} 0 ${R + 4} Q${R - 10} ${R + 6} ${R - 6} 10 Q${R - 30} ${my + 18} 0 ${my + 14} Q${-R + 30} ${my + 18} ${-R + 6} 10 Z" fill="${sp.hair_col}" stroke="${PINK}" stroke-width="${lw * .7}"/>`;
+diff -ru /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/render.py /root/robbiskill/engine/render.py
+--- /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/render.py	2026-11-30 06:29:08.466472993 +0000
++++ /root/robbiskill/engine/render.py	2026-11-30 07:00:34.647388643 +0000
+@@ -62,7 +62,7 @@
+ 
+ def render_bucket(items, W, H, fps, env, total):
+     with sync_playwright() as p:
+-        br = p.chromium.launch()
++        br = p.chromium.launch(executable_path='/opt/pw-browsers/chromium')
+         pg = br.new_page(viewport={'width': 1920, 'height': 1080}, device_scale_factor=(W / 1920))
+         pg.goto('file:///' + os.path.join(HERE, 'engine.html').replace('\\', '/').lstrip('/')); pg.wait_for_function('window.__ready===true')
+         pg.evaluate('([a,f])=>setEnv(a,f)', [env, fps])
+diff -ru /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/sets.js /root/robbiskill/engine/sets.js
+--- /root/.claude/skills/synced/6b441209-ca10-4f11-a3ae-8d89e60ba40f_68514a25-7f2a-4057-aa37-18612b1e978d/robbiskill/engine/sets.js	2026-11-30 06:29:08.466576163 +0000
++++ /root/robbiskill/engine/sets.js	2026-11-30 07:18:04.351634518 +0000
+@@ -171,6 +171,72 @@
+     s += sR(120, 520, 480, 220, '#8a3a4a', { r: 40, sw: 6 }) + sR(100, 450, 120, 290, '#7a2f3f', { r: 40, sw: 6 }) + sR(1300, 520, 480, 220, '#3a5a8a', { r: 40, sw: 6 });
+     s += sR(1500, 300, 60, 220, '#6a4a30', { sw: 5 }) + sP('M1470 300 L1590 300 L1560 220 L1500 220 Z', '#F7D88A', { sw: 5 });
+     return { svg: s, floorY: 1020, lights: [{ x: 960, y: 400, r: 620, a: .8 }, { x: 1530, y: 280, r: 380, a: .7 }, { x: 960, y: 800, r: 900, a: .3 }], glows: [{ x: 960, y: 400, r: 500, c: o.screen || '#5a8aff', a: .3 }], cones: [] };
++  },
++  factory(o) {
++    const t = o.time || 'dusk'; let s = sky(t === 'day' ? 'day' : t, 760) + (t === 'night' ? stars(7, 40, 300) : '');
++    s += sR(0, 760, 1920, 320, '#4a4038', { sw: 0 }) + sL(0, 760, 1920, 760, 6);
++    [[560, 120], [760, 200]].forEach(([x, h]) => s += sR(x, 300 - h, 70, 260 + h, '#7a3a2c', { sw: 6 }) + sR(x - 8, 300 - h, 86, 24, '#5a2a20', { sw: 5 }));
++    s += sR(300, 360, 1320, 400, '#9a4a36', { sw: 7 });
++    for (let i = 0; i < 6; i++) s += sP(`M${300 + i * 220} 360 L${410 + i * 220} 270 L${520 + i * 220} 360 Z`, '#7a3a2c', { sw: 6 });
++    for (let j = 0; j < 2; j++) for (let i = 0; i < 9; i++) s += sR(350 + i * 140, 420 + j * 130, 80, 90, j ? '#3a3a4a' : '#F6C65A', { sw: 5 });
++    s += sR(860, 610, 200, 150, '#3a2a22', { sw: 6 }) + sR(700, 300, 520, 60, '#1d2a52', { r: 6, sw: 5 }) + sT(960, 345, o.sign || 'BERKSHIRE HATHAWAY', 40, '#f4ecd8', { cls: 'sans' });
++    s += sR(0, 860, 1920, 220, '#3a3430', { sw: 0 }) + sL(0, 860, 1920, 860, 5);
++    return { svg: s, floorY: 1010, lights: [{ x: 960, y: 480, r: 760, a: .55 }, { x: 960, y: 900, r: 900, a: .35 }], glows: [{ x: 960, y: 450, r: 520, c: '#FFC85A', a: .2 }], cones: [] };
++  },
++  house(o) {
++    const t = o.time || 'day'; let s = sky(t, 780) + (t === 'night' ? stars(8, 50, 300) + moon(1600, 160, 50) : sC(1640, 170, 70, '#FFE27A', { sw: 5 }));
++    s += sR(0, 760, 1920, 320, '#5f9a4a', { sw: 0 }) + sL(0, 760, 1920, 760, 6);
++    s += sR(620, 430, 680, 330, '#EAD9B8', { sw: 7 }) + sP('M580 440 L960 220 L1340 440 Z', '#7a3a2c', { sw: 7 }) + sR(1120, 250, 60, 120, '#7a5a4a', { sw: 5 });
++    s += sR(900, 590, 120, 170, '#6a4a30', { sw: 6 }) + sC(998, 680, 7, '#d9b66a', { sw: 0 });
++    [[690, 500], [1110, 500]].forEach(([x, y]) => s += sR(x, y, 130, 110, t === 'night' ? '#F6C65A' : '#9fd6f5', { sw: 6 }) + sL(x + 65, y, x + 65, y + 110, 5) + sL(x, y + 55, x + 130, y + 55, 5));
++    s += sR(0, 840, 1920, 30, '#c9b89a', { sw: 0 }) + sP('M900 760 L1020 760 L1060 1080 L860 1080 Z', '#c9b89a', { sw: 4 });
++    for (let i = 0; i < 24; i++) s += sR(i * 82, 790, 12, 70, '#f4efe2', { sw: 3 }); s += sR(0, 800, 1920, 10, '#f4efe2', { sw: 3 });
++    [[260, 760], [1660, 760]].forEach(([x, y]) => s += sR(x - 16, y - 140, 32, 160, '#6a4a30', { sw: 5 }) + sC(x, y - 200, 110, '#3f8a4a') + sC(x - 60, y - 150, 70, '#4a9a52'));
++    if (o.sign) s += sR(560, 640, 220, 70, '#f4efe2', { r: 6 }) + sT(670, 690, o.sign, 40, SINK, { cls: 'brush' });
++    return { svg: s, floorY: 1000, lights: [{ x: 960, y: 560, r: 900, a: .6 }], glows: [], cones: [] };
++  },
++  hill(o) {
++    const t = o.time || 'day'; let s = sky(t, 1080) + (t === 'night' ? stars(4, 60, 500) : '');
++    s += sP('M-20 520 L380 300 L760 520 Z', '#dfe8f4', { sw: 6 }) + sP('M1100 560 L1520 280 L1960 560 Z', '#dfe8f4', { sw: 6 });
++    s += sP('M-20 330 C400 360 900 640 1940 900 L1940 1100 L-20 1100 Z', '#f4f8ff', { sw: 7 });
++    for (let i = 0; i < 6; i++) { const x = 1300 + i * 110, y = 820 + i * 12; s += sP(`M${x} ${y} L${x + 40} ${y - 120} L${x + 80} ${y} Z`, '#2f6a4a', { sw: 5 }) + sR(x + 34, y, 12, 26, '#6a4a30', { sw: 3 }) }
++    const r = sRng(3); for (let i = 0; i < 40; i++) s += `<circle cx="${(r() * 1920).toFixed(0)}" cy="${(r() * 900).toFixed(0)}" r="${(3 + r() * 4).toFixed(1)}" fill="#fff" opacity=".8"/>`;
++    return { svg: s, floorY: 1000, lights: [{ x: 960, y: 540, r: 1200, a: .6 }], glows: [], cones: [] };
++  },
++  park(o) {
++    const t = o.time || 'day'; let s = sky(t, 780) + (t === 'day' ? sC(300, 160, 60, '#FFE27A', { sw: 5 }) : '');
++    s += sR(0, 740, 1920, 340, '#6aa84f', { sw: 0 }) + sL(0, 740, 1920, 740, 6);
++    s += sP('M1180 760 C1170 600 1200 470 1160 380 L1260 380 C1230 470 1260 600 1260 760 Z', '#7a5a3a', { sw: 7 });
++    [[1210, 260, 230], [1040, 330, 170], [1380, 330, 170], [1120, 170, 150], [1310, 170, 150]].forEach(([x, y, rr]) => s += sC(x, y, rr, '#3f8a4a', { sw: 7 }));
++    [[1100, 240], [1300, 300], [1200, 140], [1380, 220]].forEach(([x, y]) => s += sC(x, y, 26, '#5aa85a', { sw: 0 }));
++    s += `<ellipse cx="1210" cy="900" rx="360" ry="60" fill="#3f7a3a" opacity=".55"/>`;
++    s += sR(300, 840, 340, 26, '#8a5a3a', { sw: 5 }) + sR(300, 800, 340, 22, '#8a5a3a', { sw: 5 }) + sR(320, 866, 16, 60, '#3a3a3a', { sw: 3 }) + sR(604, 866, 16, 60, '#3a3a3a', { sw: 3 });
++    return { svg: s, floorY: 1000, lights: [{ x: 960, y: 540, r: 1200, a: .6 }], glows: [], cones: [] };
++  },
++  library(o) {
++    let s = sR(0, 0, 1920, 1080, '#3a2a22', { sw: 0 });
++    for (let k = 0; k < 4; k++) { const x = 40 + k * 470; s += sR(x, 60, 420, 640, '#5a3a26', { sw: 7 }); for (let j = 0; j < 5; j++) { s += sR(x + 10, 80 + j * 124, 400, 12, '#6b4a30', { sw: 3 }); const r = sRng(k * 9 + j); let bx = x + 16; while (bx < x + 400) { const w = 18 + r() * 22, h = 70 + r() * 30; s += sR(bx, 192 + j * 124 - h, w, h, ['#8a2a2a', '#2a4a7a', '#2f6a4a', '#b8862e', '#5a3a6a'][Math.floor(r() * 5)], { sw: 3 }); bx += w + 2 } } }
++    s += sR(0, 700, 1920, 380, '#4a3424', { sw: 0 }) + sL(0, 700, 1920, 700, 6);
++    s += sR(1100, 760, 640, 50, '#7c5233', { sw: 6 }) + sR(1140, 810, 30, 180, '#6b4627', { sw: 5 }) + sR(1670, 810, 30, 180, '#6b4627', { sw: 5 });
++    s += sR(1580, 720, 60, 40, '#b8962e', { r: 6 }) + sL(1610, 720, 1610, 640, 10) + sP('M1520 650 Q1610 590 1700 650 L1680 680 L1540 680 Z', '#2F7A52', { sw: 6 });
++    return { svg: s, floorY: 1010, lights: [{ x: 1610, y: 780, r: 620, a: .95 }, { x: 960, y: 500, r: 900, a: .25 }], glows: [{ x: 1610, y: 700, r: 300, c: '#FFD27A', a: .35 }], cones: [{ x: 1610, y: 680, w0: 120, w1: 480, len: 300, lean: 0, a: .16, c: '#FFD27A' }] };
++  },
++  farm(o) {
++    let s = sky('day', 700) + sC(1600, 150, 70, '#FFE27A', { sw: 5 });
++    s += sP('M-20 640 C400 560 900 600 1940 560 L1940 1100 L-20 1100 Z', '#c9b45a', { sw: 6 });
++    for (let i = 0; i < 14; i++) s += sP(`M${-100 + i * 160} 1100 L${600 + i * 70} 600`, 'none', { sw: 3 });
++    s += sR(1180, 380, 380, 260, '#a8322e', { sw: 7 }) + sP('M1150 390 L1370 240 L1590 390 Z', '#7a2420', { sw: 7 }) + sR(1300, 480, 140, 160, '#f4efe2', { sw: 6 }) + sL(1300, 480, 1440, 640, 6) + sL(1440, 480, 1300, 640, 6);
++    s += sR(200, 470, 30, 190, '#6a4a30', { sw: 5 }) + sC(215, 430, 90, '#3f8a4a');
++    return { svg: s, floorY: 1000, lights: [{ x: 960, y: 540, r: 1200, a: .6 }], glows: [], cones: [] };
++  },
++  grocery(o) {
++    let s = sR(0, 0, 1920, 1080, '#e8dcc0', { sw: 0 });
++    for (let k = 0; k < 3; k++) { const y = 120 + k * 170; s += sR(80, y + 120, 1760, 18, '#8a5a3a', { sw: 5 }); const r = sRng(k + 2); for (let x = 100; x < 1800; x += 60) { const h = 60 + r() * 40; s += sR(x, y + 120 - h, 48, h, ['#b8322e', '#f2c230', '#3a7a4a', '#d07a2a', '#2a5a8a'][Math.floor(r() * 5)], { sw: 3 }) } }
++    s += sR(0, 700, 1920, 380, '#a8825a', { sw: 0 }) + sL(0, 700, 1920, 700, 6);
++    for (let i = 0; i < 12; i++) s += sL(i * 170, 700, i * 170 - 120 + i * 20, 1080, 3, '#8a6a46');
++    s += sR(1200, 600, 560, 200, '#8a5a3a', { sw: 7 }) + sR(1180, 580, 600, 30, '#6b4627', { sw: 6 }) + sR(1560, 500, 140, 90, '#4a4a52', { r: 8, sw: 5 }) + sR(1580, 512, 100, 30, '#9fd6f5', { sw: 3 });
++    s += sR(760, 40, 400, 70, '#b8322e', { r: 8, sw: 6 }) + sT(960, 92, o.sign || 'BUFFETT &amp; SON', 44, '#fff', { cls: 'brush' });
++    return { svg: s, floorY: 1000, lights: [{ x: 960, y: 500, r: 1100, a: .55 }], glows: [{ x: 960, y: 300, r: 700, c: '#FFE6B0', a: .15 }], cones: [] };
+   }
+ };
+ function setSVG(o, t) { const f = SETS[o.kind]; return f ? f(o, t) : { svg: sR(0, 0, 1920, 1080, '#333', { sw: 0 }), floorY: 1000, lights: [], glows: [], cones: [] } }
