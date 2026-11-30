@@ -78,7 +78,9 @@ for n, (t0, d) in enumerate(wins):
     idx = 3 + n
     fc.append(f"[{idx}:v]scale={bw}:-1,format=rgba,fade=t=in:st=0:d=0.4:alpha=1,fade=t=out:st={max(.5, d - .5):.2f}:d=0.5:alpha=1,setpts=PTS-STARTPTS+{t0:.3f}/TB[s{n}]")
     fc.append(f"[{last}][s{n}]overlay={int(28*k)}:{int(24*k)}:eof_action=pass[v{n+2}]"); last = f'v{n+2}'
-fc.append("[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+_m = subprocess.run(['ffmpeg', '-hide_banner', '-i', f'{H}/audio/voice.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+_j = json.loads(_m[_m.rindex('{'):_m.rindex('}') + 1])
+fc.append(f"[1:a]loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={_j['input_i']}:measured_TP={_j['input_tp']}:measured_LRA={_j['input_lra']}:measured_thresh={_j['input_thresh']}:offset={_j['target_offset']}:linear=true,aresample=48000[a]")
 cmd = ['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', ';'.join(fc), '-map', f'[{last}]', '-map', '[a]',
        '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.3f}', '-movflags', '+faststart', out]
 subprocess.run(cmd, check=True)
