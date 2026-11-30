@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1200" width="1300" height="1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3f8f"/><stop offset="1" stop-color="#0c1d4a"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="4" fill="#ffd2c8"/><circle cx="20" cy="20" r="4" fill="#ffd2c8"/>
+    </pattern>
+  </defs>
+  <!-- background -->
+  <rect width="1300" height="1200" fill="url(#sky)"/>
+  <g stroke="#14182a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- building left -->
+    <path d="M0 0 H400 V560 H0 Z" fill="#f0c766"/>
+    <path d="M40 0 V560 M120 0 V560 M200 0 V560 M280 0 V560 M360 0 V560" stroke="#d9a94a" stroke-width="5"/>
+    <rect x="20" y="160" width="350" height="210" rx="10" fill="#1d2a52"/>
+    <rect x="36" y="176" width="318" height="178" rx="6" fill="none" stroke="#e8dcc0" stroke-width="3"/>
+    <!-- chart right -->
+    <g stroke="none" fill="#3c78d8" opacity="0.85">
+      <rect x="1020" y="760" width="50" height="120"/><rect x="1090" y="700" width="50" height="180"/>
+      <rect x="1160" y="640" width="50" height="240"/><rect x="1230" y="560" width="50" height="320"/>
+    </g>
+    <polyline points="960,700 1040,620 1080,660 1170,540 1210,570 1280,470" fill="none" stroke="#5fe05a" stroke-width="18"/>
+    <path d="M1250 455 L1296 450 L1290 498 Z" fill="#5fe05a" stroke="#5fe05a" stroke-width="8"/>
+  </g>
+  <text x="195" y="252" text-anchor="middle" font-family="DejaVu Serif" font-size="44" fill="#f4ecd8" letter-spacing="2">BERKSHIRE</text>
+  <text x="195" y="318" text-anchor="middle" font-family="DejaVu Serif" font-size="44" fill="#f4ecd8" letter-spacing="2">HATHAWAY</text>
+
+  <!-- quote -->
+  <g font-family="Inter Display Black, Inter Black, sans-serif" font-weight="900" font-style="italic" fill="#ffffff" stroke="#0a0f24" stroke-width="10" paint-order="stroke">
+    <text x="1250" y="120" text-anchor="end" font-size="66">“Our favourite</text>
+    <text x="1250" y="200" text-anchor="end" font-size="66">holding period</text>
+    <text x="1250" y="290" text-anchor="end" font-size="66">is <tspan fill="#ffd21f" font-size="86">forever.”</tspan></text>
+    <text x="1250" y="400" text-anchor="end" font-size="40">– Warren Buffett</text>
+  </g>
+  <path d="M905 320 C1000 305 1130 300 1240 310" fill="none" stroke="#ffd21f" stroke-width="10" stroke-linecap="round"/>
+
+  <g stroke="#14182a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <!-- suit body -->
+    <path d="M40 1200 C40 860 160 700 400 640 L600 610 L800 640 C1010 690 1140 840 1170 1200 Z" fill="#1f2740"/>
+    <!-- shirt -->
+    <path d="M500 610 L600 1130 L700 610 Z" fill="#ffffff"/>
+    <!-- tie -->
+    <path d="M572 650 L628 650 L640 700 L690 1060 L640 1130 L590 1070 L560 700 Z" fill="#d42a2a"/>
+    <path d="M572 650 L628 650 L640 700 L690 1060 L640 1130 L590 1070 L560 700 Z" fill="url(#dots)" stroke="none" opacity="0.8"/>
+    <path d="M565 615 L635 615 L630 662 L570 662 Z" fill="#d42a2a"/>
+    <!-- lapels -->
+    <path d="M490 600 L410 660 L470 720 L430 760 L590 1110 L560 700 L555 640 Z" fill="#283253"/>
+    <path d="M710 600 L790 660 L740 720 L780 760 L640 1110 L645 700 L645 640 Z" fill="#283253"/>
+    <!-- collar -->
+    <path d="M490 595 L560 680 L600 625 Z M710 595 L640 680 L600 625 Z" fill="#ffffff"/>
+    <!-- neck -->
+    <path d="M520 540 L520 600 L600 630 L680 600 L680 540 Z" fill="#f1b994"/>
+
+    <!-- ears -->
+    <path d="M445 350 C405 340 395 400 410 440 C420 470 445 470 455 455 Z" fill="#f4bf9b"/>
+    <path d="M755 350 C795 340 805 400 790 440 C780 470 755 470 745 455 Z" fill="#f4bf9b"/>
+    <!-- head: fuller, jowly -->
+    <path d="M440 320 C440 205 510 160 600 160 C690 160 760 205 760 320 C766 420 770 500 728 555 C690 600 645 612 600 612 C555 612 510 600 472 555 C430 500 434 420 440 320 Z" fill="#f7c9a5"/>
+    <!-- forehead lines -->
+    <path d="M540 215 C570 205 630 205 660 215 M550 240 C580 232 620 232 650 240" fill="none" stroke="#d99a78" stroke-width="4"/>
+    <!-- hair: thin swept-back top, fuller wavy sides -->
+    <path d="M462 300 C452 250 470 205 515 185 C555 168 645 168 685 185 C730 205 748 250 738 300 C728 262 708 232 675 220 C640 208 560 208 525 220 C492 232 472 262 462 300 Z" fill="#f6f6f2"/>
+    <path d="M520 200 C560 188 600 190 625 200 M585 192 C620 182 660 186 690 202" fill="none" stroke="#c9c9c3" stroke-width="4"/>
+    <path d="M462 300 C440 290 425 300 430 320 C415 330 418 355 435 362 C428 378 440 392 455 388 L456 330 Z" fill="#f6f6f2"/>
+    <path d="M738 300 C760 290 775 300 770 320 C785 330 782 355 765 362 C772 378 760 392 745 388 L744 330 Z" fill="#f6f6f2"/>
+    <!-- eyebrows bushy white -->
+    <path d="M478 300 C500 278 545 276 572 292" fill="none" stroke="#f6f6f2" stroke-width="20"/>
+    <path d="M628 292 C655 276 700 278 722 300" fill="none" stroke="#f6f6f2" stroke-width="20"/>
+    <path d="M478 300 C500 278 545 276 572 292 M628 292 C655 276 700 278 722 300" fill="none" stroke-width="3"/>
+    <!-- eyes (smiling, small pupils) -->
+    <path d="M498 348 C515 330 555 330 568 348 C552 358 515 358 498 348 Z" fill="#ffffff" stroke-width="4"/>
+    <path d="M632 348 C645 330 685 330 702 348 C685 358 648 358 632 348 Z" fill="#ffffff" stroke-width="4"/>
+    <circle cx="535" cy="346" r="8" fill="#3a2a1e" stroke="none"/><circle cx="665" cy="346" r="8" fill="#3a2a1e" stroke="none"/>
+    <path d="M495 345 C515 325 555 325 572 345 M628 345 C645 325 685 325 705 345" fill="none" stroke-width="6"/>
+    <path d="M505 372 C520 380 545 380 560 372 M640 372 C655 380 680 380 695 372" fill="none" stroke="#d99a78" stroke-width="4"/>
+    <!-- glasses: thick dark frames -->
+    <path d="M470 312 H588 C592 312 594 316 593 322 L585 380 C584 388 578 392 570 392 H495 C485 392 478 386 476 378 L466 322 C465 316 466 312 470 312 Z" fill="#ffffff" fill-opacity="0.18" stroke-width="13"/>
+    <path d="M612 312 H730 C734 312 735 316 734 322 L724 378 C722 386 715 392 705 392 H630 C622 392 616 388 615 380 L607 322 C606 316 608 312 612 312 Z" fill="#ffffff" fill-opacity="0.18" stroke-width="13"/>
+    <path d="M593 325 C597 318 603 318 607 325" fill="none" stroke-width="11"/>
+    <path d="M466 322 L440 330 M734 322 L760 330" stroke-width="10"/>
+    <path d="M482 322 L500 322 M624 322 L642 322" stroke="#ffffff" stroke-width="4" opacity="0.7"/>
+    <!-- nose: bulbous -->
+    <path d="M590 360 C585 400 565 425 568 450 C572 472 600 476 612 466 C630 476 650 462 642 440 C635 420 615 400 610 360" fill="#f0b48e" stroke-width="5"/>
+    <!-- cheeks -->
+    <ellipse cx="500" cy="450" rx="34" ry="18" fill="#f2998a" stroke="none" opacity="0.55"/>
+    <ellipse cx="700" cy="450" rx="34" ry="18" fill="#f2998a" stroke="none" opacity="0.55"/>
+    <!-- smile lines + closed smile -->
+    <path d="M548 432 C520 470 522 505 540 530 M652 432 C680 470 678 505 660 530" fill="none" stroke="#c98563" stroke-width="5"/>
+    <path d="M540 505 C570 530 630 530 662 500" fill="none" stroke-width="7"/>
+    <path d="M575 535 C590 541 610 541 625 535" fill="none" stroke="#c98563" stroke-width="4"/>
+    <!-- jowl / chin line -->
+    <path d="M500 560 C540 595 660 595 700 560" fill="none" stroke="#d99a78" stroke-width="4"/>
+
+    <!-- arm resting, hand on desk by the mug -->
+    <path d="M858 1080 L995 1080 L992 1112 L856 1112 Z" fill="#ffffff"/>
+    <path d="M860 1100 C860 1080 900 1072 950 1076 C985 1078 1000 1095 990 1115 C980 1132 900 1134 870 1128 C858 1124 856 1112 860 1100 Z" fill="#f7c9a5"/>
+    <path d="M905 1110 L905 1128 M930 1110 L930 1130 M955 1108 L955 1128" stroke="#c98563" stroke-width="4"/>
+    <!-- desk -->
+    <rect x="-10" y="1130" width="1320" height="80" fill="#a8693a"/>
+    <path d="M-10 1130 H1310" stroke-width="7"/>
+
+    <!-- books -->
+    <g font-family="Inter Black, sans-serif">
+      <path d="M-10 1050 H600 C610 1050 615 1056 615 1064 V1118 C615 1126 610 1132 600 1132 H-10 Z" fill="#1f4fa3"/>
+      <path d="M-10 975 H560 C570 975 575 981 575 989 V1043 C575 1051 570 1057 560 1057 H-10 Z" fill="#d07a14"/>
+      <path d="M-10 900 H520 C530 900 535 906 535 914 V968 C535 976 530 982 520 982 H-10 Z" fill="#2f8a3b"/>
+      <path d="M-10 825 H500 C510 825 515 831 515 839 V893 C515 901 510 907 500 907 H-10 Z" fill="#1f4fa3"/>
+      <path d="M60 825 V907 M60 900 V982 M60 975 V1057 M60 1050 V1132" stroke-width="5"/>
+    </g>
+    <!-- mug -->
+    <path d="M1150 960 C1230 960 1240 1080 1150 1090" fill="none" stroke-width="30"/>
+    <path d="M1150 960 C1230 960 1240 1080 1150 1090" fill="none" stroke="#ffffff" stroke-width="16"/>
+    <path d="M930 900 H1160 V1110 C1160 1125 1150 1132 1135 1132 H955 C940 1132 930 1125 930 1110 Z" fill="#ffffff"/>
+    <ellipse cx="1045" cy="900" rx="115" ry="18" fill="#5a3418"/>
+    <path d="M1000 875 C990 855 1010 845 1000 825 M1050 870 C1040 850 1060 840 1050 820 M1095 875 C1085 855 1105 845 1095 825" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.6"/>
+  </g>
+  <!-- book + mug labels -->
+  <g font-family="Inter Black, Inter, sans-serif" font-weight="900" fill="#ffffff" font-size="42">
+    <text x="80" y="882">INVESTING</text>
+    <text x="80" y="957">COMPOUNDING</text>
+    <text x="80" y="1032">LONG TERM THINKING</text>
+    <text x="80" y="1107">VALUE INVESTING</text>
+  </g>
+  <text x="1045" y="1010" text-anchor="middle" font-family="DejaVu Serif" font-weight="bold" font-size="38" fill="#1d2a52">Berkshire</text>
+  <text x="1045" y="1056" text-anchor="middle" font-family="DejaVu Serif" font-weight="bold" font-size="38" fill="#1d2a52">Hathaway</text>
+</svg>
