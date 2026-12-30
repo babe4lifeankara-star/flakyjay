@@ -1,13 +1,13 @@
-# Set It Once: How to Invest Automatically From Your Nigerian Bank Account
+# How to Set Up a Standing Order With Your Nigerian Bank (and Invest Automatically)
 
 **Channel:** WeTeachMoney
-**Length:** ~8:35 (about 1,260 narrated words at 147 words per minute)
+**Length:** ~10:57 (about 1,610 narrated words at 147 words per minute)
 **Style:** flat 2D hand-drawn cartoon, with phone-screen close-ups for the how-to scenes
 **Thumbnail:** "INVEST WHILE YOU SLEEP" in yellow/red + black tag "SET IT ONCE"; Amaka asleep, coins walking from a bank building into a growing plant
 
 ---
 
-## SCENE 1: HOOK (0:00 – 0:40)
+## SCENE 1: HOOK (0:00 – 0:47)
 
 **VISUAL:** Phone buzzes: "SALARY: ₦250,000." Amaka smiles. Calendar pages flip. Food, fuel, data, and aso ebi icons each grab a stack of cash. Day 25: one lonely coin and a sticky note, "Invest this month."
 
@@ -18,11 +18,11 @@ Then salary lands. Food. Fuel. Data. Somebody's wedding. And by the twenty-fifth
 
 Amaka isn't lazy, and she isn't bad with money. Her plan has one weak point: she has to remember it, and choose it, every single month.
 
-So let's take that job away from her. In this video, I'll show you two ways to move money from your Nigerian bank account into your investments automatically, what to look for in the big banks' apps, and the mistakes that can cost you.
+So let's take that job away from her. In this video, I'll show you how to set up a standing order, so your bank sends money to your investment account by itself. Every bank has its own style, so we'll go through seven of them, one by one. Then I'll show you a second way that needs no standing order at all.
 
 ---
 
-## SCENE 2: WHY AUTOMATIC WINS (0:40 – 1:24)
+## SCENE 2: WHY AUTOMATIC WINS (0:47 – 1:32)
 
 **VISUAL:** Two pipes from a "SALARY" tank. Pipe one: spending first, a drip left for investing. Pipe two: investing first, then spending.
 
@@ -42,7 +42,7 @@ That's only an illustration. Real returns go up and down, and inflation eats int
 
 ---
 
-## SCENE 3: BEFORE YOU AUTOMATE (1:24 – 2:19)
+## SCENE 3: BEFORE YOU AUTOMATE (1:32 – 2:26)
 
 **VISUAL:** Three yellow cards drop in: "1. CHECK IT'S REAL", "2. PICK AN AMOUNT", "3. PICK A DATE."
 
@@ -64,7 +64,7 @@ Three: pick your date. Choose the day after your salary normally lands. If your 
 
 ---
 
-## SCENE 4: TWO WAYS TO DO IT (2:19 – 2:57)
+## SCENE 4: TWO WAYS TO DO IT (2:26 – 3:05)
 
 **VISUAL:** Split screen. Left, "PUSH": a bank throws a coin to an investment building. Right, "PULL": the investment building reaches over with a fishing rod and collects a coin.
 
@@ -79,7 +79,7 @@ Push keeps the control inside your bank. Pull is often easier, because the platf
 
 ---
 
-## SCENE 5: METHOD ONE, THE STANDING ORDER (2:57 – 4:02)
+## SCENE 5: METHOD ONE, THE STANDING ORDER (3:05 – 4:10)
 
 **VISUAL:** Investment app screen. Amaka taps "Fund account." An account number and name appear. She copies them.
 
@@ -104,36 +104,81 @@ Step five: check everything, then approve it with your PIN or token. Take a scre
 
 ---
 
-## SCENE 6: YOUR BANK (4:02 – 5:07)
+## SCENE 6: YOUR BANK, STEP BY STEP (4:10 – 7:26)
 
-**VISUAL:** Five plain coloured cards slide in, one per bank (name in text, no logos). Each shows the wording to look for. Tag stays on screen: "MENUS CHANGE. CHECK YOUR APP."
+**VISUAL:** Seven doors in a corridor, each a different colour with a bank's name in plain text (no logos). Tag stays on screen for the whole scene: "MENUS CHANGE. CHECK YOUR APP."
 
 **VOICEOVER:**
-Now, the big banks. Apps get redesigned all the time, so use this as a map, not a photograph.
+Now, your bank. The details you enter are nearly the same everywhere. What changes is where each bank hides the button, and what it calls it. Apps also get redesigned, so if your screen looks different, look for the same words.
 
-Access Bank. In the mobile app, look for Transfer, then Scheduled Transfers, then Add Transfer. You can choose an Access account or another bank.
+**VISUAL:** Door 1, "ACCESS BANK." Phone steps: Show All → Transfer → Scheduled Transfers → Add Transfer → PIN.
 
-GTBank. Look for Standing Order under transfers, in internet banking or the GTWorld app.
+**VOICEOVER:**
+Access Bank. Here, the words to look for are Scheduled Transfers.
 
-UBA. In internet banking, look for a choice between one time and standing instruction, then pick recurring and monthly. The mobile app also lets you schedule transactions.
+Sign in to the mobile app and tap Show All. Tap Transfer, then Scheduled Transfers, then Add Transfer. Choose Access Transfer or Other Bank Transfer, depending on where your investment account is. Fill in the details, check them, and approve with your PIN.
 
-First Bank. You can set up standing orders on FirstOnline, the internet banking site. FirstMobile also has scheduled payments.
+**VISUAL:** Door 2, "GTBANK." Phone: Standing Order. Then a paper form: "NEW / MODIFY / CANCEL."
 
-And Zenith Bank. Standing orders are in internet banking, and the mobile app lists scheduled payments.
+**VOICEOVER:**
+GTBank. Here, it's called a Standing Order.
+
+In the GTWorld app, look for Standing Order, and if it isn't with your transfers, check the Requests menu. In internet banking, look under Account Transfers, then Standing Order, then New Standing Order. Enter the account, the amount, how often, and for how long.
+
+Prefer paper? GTBank has a standing order form. You use the same form to change or cancel one.
+
+**VISUAL:** Door 3, "UBA." Laptop: field "One Time / Standing Instruction" → "Recurring" → "Monthly."
+
+**VOICEOVER:**
+UBA. Here, it's hidden inside the normal transfer page.
+
+In internet banking, start a transfer to a UBA account or another bank. Find the field that says One Time or Standing Instruction, and choose Recurring. Then pick monthly. You approve it with your Secure Pass token. UBA's mobile app can schedule transactions too.
+
+**VISUAL:** Door 4, "FIRST BANK." Phone: Schedule Payment → Add Schedule Payment → Transaction Type → Submit.
+
+**VOICEOVER:**
+First Bank. Here, look for Schedule Payment.
+
+In FirstMobile, open the schedule payment option and select Add Schedule Payment. Choose the transaction type, enter the details, and submit. If you prefer a computer, FirstOnline lets you create and cancel standing orders.
+
+**VISUAL:** Door 5, "ZENITH BANK." Laptop: "Standing Orders." Phone: "Scheduled Payments."
+
+**VOICEOVER:**
+Zenith Bank. Two names to look for here.
+
+In internet banking, look for Standing Orders. In the mobile app, look for Scheduled Payments. Before you approve, make sure it says it will repeat every month, and isn't just one payment on a future date.
+
+**VISUAL:** Door 6, "STANBIC IBTC." Phone: Transfers → Scheduled Payments → Schedule a Payment.
+
+**VOICEOVER:**
+Stanbic IBTC. This one gives you two routes.
+
+Go to Transfers, then Scheduled Payments, then Schedule a Payment. Choose the transaction type and the account to debit. Enter the amount and the account number, then how often, how many payments, and the start date. Confirm it, and you're done.
+
+Or make a normal transfer first, then tap Schedule Payment right after it.
+
+**VISUAL:** Door 7, "UNION BANK." Laptop: Transfer → Set Up Standing Orders (Transfers).
+
+**VOICEOVER:**
+And Union Bank. On UnionOnline, go to Transfer, then Set Up Standing Orders, for transfers.
+
+Choose the account to debit, then the receiving bank and account number. Add your narration, the amount, the start and end dates, and choose monthly. Then approve it with your security word and your token or OTP.
 
 **VISUAL:** Amaka at a bank counter handing over a form. A teller smiles.
 
 **VOICEOVER:**
-Using a different bank, or can't find it? Search the app's help section, call the number on the back of your card, or ask at a branch for a standing order form. Before you sign, ask if there's a charge.
+Is your bank not on the list, or you can't find the button? Search the app for the words standing order, schedule, or recurring. Still nothing? Call the number on the back of your card, or go to a branch and ask for a standing order form.
+
+Whichever bank you use, ask two questions. Is there a charge? And how do I cancel it?
 
 ---
 
-## SCENE 7: METHOD TWO, THE DIRECT DEBIT (5:07 – 6:19)
+## SCENE 7: METHOD TWO, THE DIRECT DEBIT (7:26 – 8:41)
 
 **VISUAL:** Investment app: "Create plan" → "₦20,000" → "Monthly" → "Link bank account" → "Approve."
 
 **VOICEOVER:**
-Method two, the pull.
+Method two, the pull. Use this if your bank makes standing orders difficult.
 
 Inside your investment app, create a plan. Choose the amount, choose monthly, and choose the date. Then link your bank account and approve the direct debit.
 
@@ -153,7 +198,7 @@ And you can change your mind. Central Bank rules let you cancel a direct debit t
 
 ---
 
-## SCENE 8: FIVE MISTAKES TO AVOID (6:19 – 7:41)
+## SCENE 8: FIVE MISTAKES TO AVOID (8:41 – 10:03)
 
 **VISUAL:** Five black typed cards, one per mistake, each with a quick gag.
 
@@ -184,7 +229,7 @@ Mistake five: setting it and forgetting it forever. Every three months, take fif
 
 ---
 
-## SCENE 9: YOUR TEN-MINUTE PLAN (7:41 – 8:35)
+## SCENE 9: YOUR TEN-MINUTE PLAN (10:03 – 10:57)
 
 **VISUAL:** Checklist on screen, ticks appearing one by one.
 
@@ -211,15 +256,19 @@ If it helped you, subscribe to WeTeachMoney, because every money story has a les
 
 ## Before you record: check these
 
-Researched 30 December 2026 from search results, not from inside the bank apps. **Open each bank's app and confirm Scene 6 first**; it is the part most likely to be out of date.
+Researched 30 December 2026. The banks' websites could not be opened from the research environment, so these steps come from **search-engine extracts of the pages below, not from the pages or apps themselves**. Test every bank in Scene 6 on a real account before recording.
 
 | Claim | What it rests on | Confidence |
 |---|---|---|
-| Access: Transfer → Scheduled Transfers → Add Transfer | [Access Bank product page](https://www.accessbankplc.com/personal/kids-teens/early-savers-account) and bank site search. The steps are for the "Access Mobile App"; AccessMore may differ | Medium |
-| GTBank: standing orders in internet banking and GTWorld | [GTBank Help Centre](https://www.gtbank.com/help-centre), described for **non-resident** customers. Resident GTWorld users: confirm. The internet banking steps found date from about 2017 | Medium-low |
-| UBA: One Time / Standing Instruction → Recurring | [UBA internet banking manual, 2020](https://www.ubagroup.com/wp-content/uploads/2020/05/Internet-banking-manual-updated-may-15-2020.pdf); app scheduling from [UBA](https://roa.ubagroup.com/digital-experience/) | Medium-low (old) |
-| First Bank: standing orders on FirstOnline, scheduled payments on FirstMobile | [FirstOnline](https://www.firstbanknigeria.com/personal/ways-to-bank/online-banking/firstonline/), [FirstMobile](https://www.firstbanknigeria.com/getfirstmobile/) | Medium |
-| Zenith: standing orders online, scheduled payments in app | [Internet banking](https://www.zenithbank.com/internet-banking/), [e-banking](https://www.zenithbank.com/personal-banking/electronic-banking/). Not clear whether the app's version repeats monthly | Medium |
+| **Access:** Show All → Transfer → Scheduled Transfers → Add Transfer → PIN | [Access Bank site](https://www.accessbankplc.com/personal/kids-teens/early-savers-account); steps are for the "Access Mobile App", AccessMore may differ | Medium |
+| **GTBank internet banking:** Account Transfers → Standing Order → New Standing Order | [GTBank *737# site](https://737.gtbank.com/features), about 2017 | Low (old) |
+| **GTWorld:** has standing orders; "Requests" menu | Feature: [Google Play](https://play.google.com/store/apps/details?id=com.gtbank.gtworldv1). "Requests" comes only from a TikTok page | Feature medium, **menu low** |
+| **GTBank form:** new, modify, cancel | [Standing Order Instruction Form](https://gtbank-plc.files.svdcdn.com/production/general/Standing-Order-Instruction-Form.pdf) | High |
+| **UBA:** One Time/Standing Instruction → Recurring → Monthly; Secure Pass | [UBA manual, 2020](https://www.ubagroup.com/wp-content/uploads/2020/05/Internet-banking-manual-updated-may-15-2020.pdf); app scheduling from [UBA](https://roa.ubagroup.com/digital-experience/) | Medium-low (old) |
+| **First Bank:** Schedule Payment → Add Schedule Payment | [FirstMobile FAQ](https://www.firstbanknigeria.com/getfirstmobile/), [FirstOnline](https://www.firstbanknigeria.com/personal/ways-to-bank/online-banking/firstonline/). Confirm "eligible transactions" includes other banks | Medium |
+| **Zenith:** feature names only, no click path found | [Internet banking](https://www.zenithbank.com/internet-banking/), [e-banking](https://www.zenithbank.com/personal-banking/electronic-banking/) | Medium |
+| **Stanbic IBTC:** Transfers → Scheduled Payments → Schedule a payment | [My Bank 3.0 FAQ](https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Personal/Products/Ways%20To%20Bank/Appbility/Stanbic%20IBTC%20Bank%20Mobile%20App%203.0%20FAQs.pdf) | Medium-high |
+| **Union Bank:** Transfer → Set up standing orders (transfers) | [UnionOnline FAQ](https://www.unionbankng.com/support/faqs/) | Medium-high |
 | ₦50 stamp duty, paid by sender, ₦10,000 and above | [Nairametrics](https://nairametrics.com/2025/12/31/bank-transfers-senders-to-pay-n50-stamp-duty-from-january-1-2026). Banks list exemptions such as salaries and some same-bank transfers | High |
 | Cowrywise: link a commercial bank account, ₦50 step | [Cowrywise help](https://help.cowrywise.com/en/articles/6651674-payment-methods-on-cowrywise) | Medium-high |
 | PiggyVest AutoSave: daily, weekly, monthly | [PiggyVest](https://app.piggyvest.com/autosave) (described as debiting your card) | Medium-high |
@@ -227,6 +276,7 @@ Researched 30 December 2026 from search results, not from inside the bank apps. 
 | Check operators on the SEC's own portals | [SEC public notice](https://www.sec.gov.ng/for-investors/keep-track-of-circulars/public-notice-unregistered-online-investment-schemes/) | High |
 
 - **Bank transfer fees are left out on purpose.** The 2020 CBN guide sets ₦10 / ₦25 / ₦50 by amount. A new guide was drafted in April 2026, and sources disagree on whether it is in force. Check cbn.gov.ng before putting figures on screen.
+- **Banks left out:** no reliable steps found for Fidelity, FCMB, Sterling, Wema/ALAT, Kuda, OPay, PalmPay, or Moniepoint. That does not mean they lack the feature.
 - **Standing order charges** differ by bank and by branch or online.
 - **Growth maths:** ₦20,000 at each month end, 1% a month (12% a year, compounded monthly). 10 years: ₦2.4M in, ≈ ₦4.60M. 20 years: ₦4.8M in, ≈ ₦19.79M. Before fees, tax, and inflation.
 - **Naming platforms:** Cowrywise and PiggyVest are examples, not recommendations. If either ever sponsors the video, say so on screen.
