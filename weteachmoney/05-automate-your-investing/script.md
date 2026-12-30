@@ -123,7 +123,7 @@ Sign in to the mobile app and tap Show All. Tap Transfer, then Scheduled Transfe
 **VOICEOVER:**
 GTBank. Here, it's called a Standing Order.
 
-In the GTWorld app, look for Standing Order, and if it isn't with your transfers, check the Requests menu. In internet banking, look under Account Transfers, then Standing Order, then New Standing Order. Enter the account, the amount, how often, and for how long.
+In internet banking, go to your transfers and look for Standing Order, then New Standing Order. The GTWorld app has standing orders too. Enter the account, the amount, how often, and for how long.
 
 Prefer paper? GTBank has a standing order form. You use the same form to change or cancel one.
 
@@ -262,7 +262,7 @@ Researched 30 December 2026. The banks' websites could not be opened from the re
 |---|---|---|
 | **Access:** Show All → Transfer → Scheduled Transfers → Add Transfer → PIN | [Access Bank site](https://www.accessbankplc.com/personal/kids-teens/early-savers-account); steps are for the "Access Mobile App", AccessMore may differ | Medium |
 | **GTBank internet banking:** Account Transfers → Standing Order → New Standing Order | [GTBank *737# site](https://737.gtbank.com/features), about 2017 | Low (old) |
-| **GTWorld:** has standing orders; "Requests" menu | Feature: [Google Play](https://play.google.com/store/apps/details?id=com.gtbank.gtworldv1). "Requests" comes only from a TikTok page | Feature medium, **menu low** |
+| **GTWorld:** has standing orders (no menu path found) | [Google Play listing](https://play.google.com/store/apps/details?id=com.gtbank.gtworldv1) | Medium |
 | **GTBank form:** new, modify, cancel | [Standing Order Instruction Form](https://gtbank-plc.files.svdcdn.com/production/general/Standing-Order-Instruction-Form.pdf) | High |
 | **UBA:** One Time/Standing Instruction → Recurring → Monthly; Secure Pass | [UBA manual, 2020](https://www.ubagroup.com/wp-content/uploads/2020/05/Internet-banking-manual-updated-may-15-2020.pdf); app scheduling from [UBA](https://roa.ubagroup.com/digital-experience/) | Medium-low (old) |
 | **First Bank:** Schedule Payment → Add Schedule Payment | [FirstMobile FAQ](https://www.firstbanknigeria.com/getfirstmobile/), [FirstOnline](https://www.firstbanknigeria.com/personal/ways-to-bank/online-banking/firstonline/). Confirm "eligible transactions" includes other banks | Medium |
